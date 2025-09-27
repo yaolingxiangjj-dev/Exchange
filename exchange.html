@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Currency Rates</title>
+  <style>
+    body {
+      background-color: #111;
+      color: #eee;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      flex-direction: column;
+    }
+    h1 {
+      margin-bottom: 20px;
+      font-size: 1.5rem;
+      color: #4CAF50;
+    }
+    .widget-container {
+      width: 320px;
+      max-width: 90%;
+      background: #222;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 0 12px rgba(0,0,0,0.5);
+    }
+    a {
+      color: #888;
+      font-size: 0.8rem;
+      text-decoration: none;
+    }
+    a:hover {
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+  <h1>💱 Live Exchange Rates</h1>
+  <div class="widget-container">
+    <!-- START CODE Attention! Do not modify this code; -->
+    <script>
+      var fm = "USD";            // Base currency
+      var to = "CNY,HKD,MOP,AUD"; // Target currencies
+      var tz = "8";              // Timezone
+      var sz = "1x238";          // Size
+      var lg = "en";             // Language
+      var st = "primary";        // Style
+      var cd = 0;                // Compact display
+      var am = 1;                // Amount
+    </script>
+    <script src="//currencyrate.today/exchangerates"></script>
+    <div style="text-align:right">
+      <a href="https://currencyrate.today" target="_blank">CurrencyRate</a>
+    </div>
+    <!-- END CODE -->
+  </div>
+</body>
+</html>
